@@ -13,7 +13,7 @@
 
 ## agents/
 
-仓库协作文档，三个都**被 `AGENTS.md` 引用**：`domain.md`（领域文档约定）、`issue-tracker.md`（任务跟踪约定）、`triage-labels.md`（分拣标签约定）。
+本目录保留 `domain.md`（领域文档约定）和 `issue-tracker.md`（任务跟踪约定）。分拣标签见本机 `../../my-agent-skills/docs/agents/triage-labels.md` 或[主仓公开版本](https://github.com/liuli195/my-agent-skills/blob/main/docs/agents/triage-labels.md)。
 
 ## research/
 
