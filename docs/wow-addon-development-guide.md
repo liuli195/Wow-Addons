@@ -181,7 +181,7 @@ Mechanic 通过 `!Mechanic`（引导插件）和 `Mechanic`（诊断插件）与
 
 上述技能在宿主清单中已安装，不代表目标仓库已初始化。执行时先从技能清单解析当前入口，再读取技能及适用参考文件，避免在仓库中写死插件缓存版本路径。
 
-本仓库开发变更使用当前 dev-flow（开发流程）技能。执行时从宿主技能清单解析入口，按阶段加载需求、测试驱动、审查、规格与交付依赖及确认门禁。项目配置见 [任务跟踪约定](agents/issue-tracker.md)、[任务分拣标签](agents/triage-labels.md) 和 [领域文档约定](agents/domain.md)。
+本仓库开发变更使用当前 dev-flow（开发流程）技能。执行时从宿主技能清单解析入口，按阶段加载需求、测试驱动、审查、规格与交付依赖及确认门禁。项目配置见 [任务跟踪约定](agents/issue-tracker.md)、[主仓任务分拣标签](https://github.com/liuli195/my-agent-skills/blob/main/docs/agents/triage-labels.md)（本机 `../../my-agent-skills/docs/agents/triage-labels.md`） 和 [领域文档约定](agents/domain.md)。
 
 ## 4. 配置唯一构建与验证入口
 
